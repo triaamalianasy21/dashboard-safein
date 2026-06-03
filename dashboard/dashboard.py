@@ -709,6 +709,6 @@ with tab2:
 # ── Footer ────────────────────────────────────────────────────────────────────
 st.markdown("""
 <div style="text-align:center; padding:2rem 0 0.5rem; color:#3a4466; font-size:0.78rem;">
-    FinHealth Dashboard · Capstone Project Data Science · 2024
+    SAFEIN Dashboard · Capstone Project · 2026
 </div>
 """, unsafe_allow_html=True)
